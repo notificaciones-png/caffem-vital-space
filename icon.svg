@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#21cdb0"/>
-      <stop offset="1" stop-color="#33c75a"/>
+      <stop offset="0" stop-color="#2a80ff"/>
+      <stop offset="1" stop-color="#0a2eb8"/>
     </linearGradient>
   </defs>
   <rect width="512" height="512" rx="112" fill="url(#g)"/>
-  <g fill="#fff">
+  <g fill="#050508">
     <rect x="150" y="242" width="212" height="28" rx="14"/>
     <rect x="166" y="176" width="40" height="160" rx="16"/>
     <rect x="306" y="176" width="40" height="160" rx="16"/>
     <rect x="120" y="206" width="34" height="100" rx="15"/>
     <rect x="358" y="206" width="34" height="100" rx="15"/>
   </g>
-  <path d="M214 150c24-28 62-28 84 0" fill="none" stroke="#06111c" stroke-width="20" stroke-linecap="round"/>
-  <rect x="176" y="366" width="160" height="44" rx="22" fill="#06111c"/>
+  <path d="M214 150c24-28 62-28 84 0" fill="none" stroke="#050508" stroke-width="20" stroke-linecap="round"/>
+  <rect x="176" y="366" width="160" height="44" rx="22" fill="#050508"/>
   <text x="256" y="396" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" fill="#fff">CAFFEM</text>
 </svg>
