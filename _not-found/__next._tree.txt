@@ -1,4 +1,4 @@
 :HL["/caffem-vital-space/_next/static/chunks/28_16ko8wwsm9.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"t5_LNacQBPgEjQFRX_xgz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5XtMNldUWfxTlEw1BAprk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
